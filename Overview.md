@@ -1,5 +1,5 @@
 # Design Philosophy
-Plural’s design philosophy is referred to internally as the **Oscar principle.** It is a philosophy that structures its systems, interactions, and interfaces to assume all users of the software are good actors. That is, all users are persons who:
+Plural’s design philosophy is referred to internally as the **Oscar principle.** It is a philosophy that structures its systems, interactions, and interfaces to assume all users of the software are good actors. That is, all users are expected to:
 
 > - Prioritise the well-being of others.
 > - Use all systems without malicious intent.
