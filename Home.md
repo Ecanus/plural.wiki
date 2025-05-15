@@ -5,5 +5,6 @@ Welcome to the Plural wiki!
 Plural is an application designed to foster collective effort in communities. See the following links to get started:
 
 * Getting started
+* [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
 * [Open issues](https://github.com/Ecanus/plural/issues)
 * [Reporting a bug](https://github.com/Ecanus/plural/issues/new/choose)
