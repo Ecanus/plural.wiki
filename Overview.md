@@ -1,3 +1,12 @@
+# Design Philosophy
+Plural’s design philosophy is referred to internally as the **Oscar principle,** and assumes that users of the software will be good actors. 
+
+That is, persons who:
+
+> - Prioritise the well-being of others
+> - Use all systems without malicious intent
+> - Adhere to the [Code of Conduct](https://github.com/Ecanus/plural/blob/main/CODE_OF_CONDUCT.md) of the community.
+
 # Pages in Plural
 
 ## Log in page
