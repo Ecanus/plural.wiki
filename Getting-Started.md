@@ -5,7 +5,7 @@ To better understand the structure and design philosophy of the app, see the fol
 * [Known Issues](https://github.com/Ecanus/plural/wiki/Known-Issues)
 
 To learn how to navigate the app interface, see the following:
-* [How to create an Ask](https://github.com/Ecanus/plural/wiki/How-to-create-an-Ask)
-* [How to sponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-an-Ask)
-* [How to unsponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-unsponsor-an-Ask)
-* [How to mark an Ask as target met](https://github.com/Ecanus/plural/wiki/How-to-mark-an-Ask-as-target-met)
+* [Creating an Ask](https://github.com/Ecanus/plural/wiki/How-to-create-an-Ask)
+* [Sponsoring an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-an-Ask)
+* [Unsponsoring an Ask](https://github.com/Ecanus/plural/wiki/How-to-unsponsor-an-Ask)
+* [Marking an Ask as target met](https://github.com/Ecanus/plural/wiki/How-to-mark-an-Ask-as-target-met)
