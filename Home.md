@@ -1,10 +1,5 @@
 ![Logo of the application written as "plural" with all in lowercase, with the "a" letter represented as a greater than symbol](https://storage.googleapis.com/plural-assets/Plural_App_Logo.png)
 
-Welcome to the Plural wiki!
+Plural is a free and open-source mutual aid application designed to foster collective effort in communities. Users can request aid, and provide aid to others via online posts referred to as Asks, to outline their needs and how best to help them. To learn more, please see the following:
 
-Plural is a mutual aid application designed to foster collective effort in communities. See the following links to get started:
-
-* [Getting started](https://github.com/Ecanus/plural/wiki/Getting-Started)
-* [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
-* [Open issues](https://github.com/Ecanus/plural/issues)
-* [Reporting a bug](https://github.com/Ecanus/plural/issues/new/choose)
+[Getting started](https://github.com/Ecanus/plural/wiki/Getting-Started) - [Reporting a bug](https://github.com/Ecanus/plural/issues/new/choose) - [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
