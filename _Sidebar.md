@@ -1,4 +1,4 @@
-[**Home**](https://github.com/Ecanus/plural/wiki)
+## [Home](https://github.com/Ecanus/plural/wiki)
 
 * FAQ
 * [Getting started](https://github.com/Ecanus/plural/wiki/Getting-started)
