@@ -1,4 +1,4 @@
-**How to**
+**How to...**
 
-* How to create an Ask
-* How to sponsor an Ask
+* [Create an Ask](https://github.com/Ecanus/plural/wiki/How-to-create-an-Ask)
+* [Sponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-an-Ask)
