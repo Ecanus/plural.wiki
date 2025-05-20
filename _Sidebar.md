@@ -1,3 +1,4 @@
+* FAQ
 * [Getting started](https://github.com/Ecanus/plural/wiki/Getting-started)
 * [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
 
