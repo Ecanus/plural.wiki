@@ -2,4 +2,4 @@
 
 Plural is a **free and open-source mutual aid application** designed to foster collective effort in communities. Users can request aid, and provide aid to others via posts, referred to as Asks, to outline their needs and how best to help them. To learn more, please see the following:
 
-[Getting started](https://github.com/Ecanus/plural/wiki/Getting-Started) - [Reporting a bug](https://github.com/Ecanus/plural/issues/new/choose) - [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
+[Getting started](https://github.com/Ecanus/plural/wiki/Getting-Started) - [Report a bug](https://github.com/Ecanus/plural/issues/new/choose) - [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
