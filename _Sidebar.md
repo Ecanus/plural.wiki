@@ -2,6 +2,14 @@
 * [Getting started](https://github.com/Ecanus/plural/wiki/Getting-started)
 * [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
 
+## Features
+* Asks
+* Do Documents
+* Gardens
+* Invitations
+* Landing Page
+* Settings
+
 ## How to...
 
 * Change your name
