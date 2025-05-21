@@ -23,3 +23,7 @@
 * Set default currency
 * Set default instructions
 * Sponsor / unsponsor an Ask
+
+## Dev
+
+* Code conventions
