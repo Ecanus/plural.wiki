@@ -9,7 +9,7 @@
 * Do Documents
 * Gardens
 * Invitations
-* Landing Page
+* Landing page
 * Settings
 
 ## How to...
