@@ -2,7 +2,7 @@ In this document are guidelines on how to create and maintain effective code, de
 
 The majority of these guidelines were taken from [Effective Dart](https://dart.dev/effective-dart).
 
-# How to read the guides
+## How to read the guides
 
 - DO guidelines describe practices that should always be followed.
 - PREFER guidelines are practices that you should follow. However, they may be circumstances where it make sense to do otherwise.
