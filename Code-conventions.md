@@ -13,10 +13,10 @@ The majority of these guidelines were taken from [Effective Dart](https://dart.d
 # Code
 
 ### DO limit partial imports to five or less attributes
-When five, or fewer, properties are used from a library, selectively import what is needed. For example:
+When five, or fewer, properties are used from a library, only import the properties that are needed. For example:
 
 ```dart
-import 'dart:developer' as developer;
+import 'package:flutter/material.dart' show InlineSpan, TextSpan;
 ```
 
 ### AVOID catches without `on` clauses
