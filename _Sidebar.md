@@ -26,4 +26,4 @@
 
 ## Dev
 
-* Code conventions
+* [Code conventions](https://github.com/Ecanus/plural/wiki/Code-conventions)
