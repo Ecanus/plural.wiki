@@ -27,3 +27,7 @@
 ## Dev
 
 * [Code conventions](https://github.com/Ecanus/plural/wiki/Code-conventions)
+  * [Code](https://github.com/Ecanus/plural/wiki/Code-conventions#code)
+  * [Design](https://github.com/Ecanus/plural/wiki/Code-conventions#design)
+  * [Documentation](https://github.com/Ecanus/plural/wiki/Code-conventions#documentation)
+  * [Style](https://github.com/Ecanus/plural/wiki/Code-conventions#style)
