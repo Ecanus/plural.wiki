@@ -70,6 +70,8 @@ bool get canResize => ...
 
 # Style
 
+## Identifiers
+
 ### DO name import prefixes using `lowercase_with_underscores`
 ```dart
 import 'dart:math' as math;
@@ -120,4 +122,48 @@ var tvSet = Television();
 var mrRogers = "hello, world";
 ```
 
+### PREFER using wildcards for unused callback parameters
+Sometimes the type signature of a callback function requires a parameter, but the callback implementation doesn't use that parameter. In this case, it's idiomatic to name the unused parameter `_`, which declares a wildcard variable that is non-binding.
 
+```dart
+futureOfVoid.then((_) {
+    print('Operation complete.');
+});
+```
+
+## Ordering
+
+### DO place `dart:` imports before other imports
+```dart
+import 'dart:async';
+import 'dart:collection';
+
+import 'package:bar/bar.dart';
+import 'package:foo/foo.dart';
+```
+
+### DO place `package:` imports before relative imports
+```dart
+import 'package:bar/bar.dart';
+import 'package:foo/foo.dart';
+
+import 'util.dart';
+```
+
+### DO sort sections alphabetically
+
+```dart
+// Auth
+import 'package:plural_app/src/features/authentication/domain/app_user.dart';
+
+// Common Functions
+import 'package:plural_app/src/common_functions/markdown.dart';
+
+// Constants
+import 'package:plural_app/src/constants/app_values.dart';
+import 'package:plural_app/src/constants/fields.dart';
+import 'package:plural_app/src/constants/formats.dart';
+
+// Utils
+import 'package:plural_app/src/utils/app_state.dart';
+```
