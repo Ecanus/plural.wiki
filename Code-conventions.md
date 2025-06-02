@@ -4,9 +4,9 @@ The majority of these guidelines were taken from [Effective Dart](https://dart.d
 
 ## How to read the guides
 
-- DO guidelines describe practices that should always be followed.
-- PREFER guidelines are practices that you should follow. However, they may be circumstances where it make sense to do otherwise.
-- AVOID guidelines are the dual to "prefer", that is, things you shouldn't do, but where they may be good reason to on rare occasions.
+- **DO** guidelines describe practices that should always be followed.
+- **PREFER** guidelines are practices that you should follow. However, they may be circumstances where it make sense to do otherwise.
+- **AVOID** guidelines are the dual to "prefer", that is, things you shouldn't do, but where they may be good reason to on rare occasions.
 
 ---
 
