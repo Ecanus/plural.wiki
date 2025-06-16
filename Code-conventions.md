@@ -72,7 +72,7 @@ The doc comment should clarify the states this variable represents.
 
 ```dart
 /// Whether the modal is currently displayed to the user.
-bool is Visible;
+bool isVisible;
 
 // Whether resizing the current browser window will resize the modal.
 bool get canResize => ...
