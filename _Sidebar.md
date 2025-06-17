@@ -2,7 +2,7 @@
 
 * FAQ
 * Getting started
-* Glossary
+* [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
 
 ## Features
 * Asks
