@@ -4,7 +4,7 @@ You can change the value for **default instructions** in your settings. The valu
 
 ## Changing default instructions in Garden page
 
-From within a Garden page, you can change the value of default instructions by performing the following steps:
+From within a Garden page, you can change the value of default instructions with the following steps:
 
 1. In the bottom menu bar, click on the **Settings** button
 2. Update the value of **Default instructions**
@@ -14,7 +14,7 @@ From within a Garden page, you can change the value of default instructions by p
 
 ## Changing default instructions in Landing page
 
-From within the Landing page, you can change the value of default instructions by performing the following steps:
+From within the Landing page, you can change the value of default instructions with the following steps:
 
 1. Click on the **Settings** tab
 2. Update the value of **Default instructions**
