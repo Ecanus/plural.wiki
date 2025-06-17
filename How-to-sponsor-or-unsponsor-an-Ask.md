@@ -1,6 +1,8 @@
-Sponsoring is a means of tracking which Asks you have given aid to, and can be toggled from within an Ask dialog box.
+Sponsoring is a means of tracking which Asks you have given aid to. 
 
-### Sponsoring an Ask 
+You can toggle an Ask as sponsored - or unsponsored - from within an Ask dialog box.
+
+## Sponsoring an Ask 
 
 From within a Garden page, you can mark an Ask as sponsored through the following steps:
 
@@ -9,7 +11,7 @@ From within a Garden page, you can mark an Ask as sponsored through the followin
 
 ![Gif walking through the steps to sponsor an Ask.](https://storage.googleapis.com/plural-assets/wiki/how_to_sponsor_unsponsor_an_ask/001.gif)
 
-### Unsponsoring an Ask 
+## Unsponsoring an Ask 
 
 From within a Garden page, you can mark an Ask as unsponsored through the following steps:
 
