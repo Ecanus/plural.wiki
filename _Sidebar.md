@@ -21,7 +21,7 @@
 * Leave a Garden
 * Mark an Ask as target met
 * Set default currency
-* Set default instructions
+* [Change default instructions](https://github.com/Ecanus/plural/wiki/How-to-change-default-instructions)
 * [Sponsor / unsponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-or-unsponsor-an-Ask)
 
 ## Dev
