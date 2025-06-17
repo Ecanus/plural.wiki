@@ -1,4 +1,4 @@
-This page provides instructions on how to sponsor, and unsponsor, an Ask in Plural. Sponsoring is a means of tracking which Asks you have given aid to, and can be toggled from within an Ask dialog box.
+Sponsoring is a means of tracking which Asks you have given aid to, and can be toggled from within an Ask dialog box.
 
 ### Sponsoring an Ask 
 
