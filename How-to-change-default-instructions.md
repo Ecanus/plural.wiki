@@ -10,6 +10,8 @@ From within a Garden page, you can change the value of default instructions by p
 2. Update the value of **Default instructions**
 3. Click on the **Save changes** button
 
+![Gif walking through the steps to change default instructions in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_change_default_instructions/001.gif)
+
 ## Changing default instructions in Landing page
 
 From within the Landing page, you can change the value of default instructions by performing the following steps:
@@ -17,3 +19,5 @@ From within the Landing page, you can change the value of default instructions b
 1. Click on the **Settings** tab
 2. Update the value of **Default instructions**
 3. Click on the **Save changes** button
+
+![Gif walking through the steps to change default instructions in Landing page](https://storage.googleapis.com/plural-assets/wiki/how_to_change_default_instructions/002.gif)
