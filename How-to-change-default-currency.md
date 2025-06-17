@@ -1,0 +1,25 @@
+The currency of an Ask denotes the expected currency of the Ask's [target sum](github.com/Ecanus/plural/wiki/Glossary#target-sum) and [boon](https://github.com/Ecanus/plural/wiki/Glossary#boon).
+
+You can change the value for **default currency** in your settings. The value that you set will be used to pre-fill the **currency** field of an Ask when creating a new Ask.
+
+## Changing default currency in Garden page
+
+From within a Garden page, you can change the value of default currency with the following steps:
+
+1. Click on the **Settings** button in the bottom bar
+2. Click on the  ![mode edit outlined material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button
+3. Select a currency from the dropdown menu
+4. Click on the **Save changes** button
+
+![Gif walking through the steps to change default currency in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_change_default_currency/001.gif)
+
+## Changing default currency in Landing page
+
+From within the Landing page, you can change the value of default currency with the following steps:
+
+1. Click on the **Settings** tab
+2. Click on the  ![mode edit outlined material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button
+3. Select a currency from the dropdown menu
+4. Click on the **Save changes** button
+
+![Gif walking through the steps to change default currency in Landing page](https://storage.googleapis.com/plural-assets/wiki/how_to_change_default_currency/002.gif)
