@@ -6,6 +6,6 @@ You can create an Ask in the Garden page with the following steps:
 2. Fill in the required fields
 4. Click on the **Save changes** button
 
-Some details of note are:
+Some details to note:
 1. The [Boon](https://github.com/Ecanus/plural/wiki/Glossary#boon) must be less than the [Target sum](https://github.com/Ecanus/plural/wiki/Glossary#target-sum)
 2. Both the [Description](https://github.com/Ecanus/plural/wiki/Glossary#description) and the [Instructions](https://github.com/Ecanus/plural/wiki/Glossary#instructions) support markdown for urls
