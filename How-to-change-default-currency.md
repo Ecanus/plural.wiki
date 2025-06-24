@@ -6,8 +6,8 @@ You can change the value for **default currency** in your settings. The value th
 
 From within a Garden page, you can change the value of default currency with the following steps:
 
-1. Click on the **Settings** button in the bottom bar
-2. Click on the  ![mode edit outlined material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button
+1. Click on the ![settings icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/settings_24dp_E3E3E3.svg)  button in the bottom bar to open the **Settings**
+2. Click on the  ![mode edit outlined material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button in the **Default currency** text field
 3. Select a currency from the dropdown menu
 4. Click on the **Save changes** button
 
@@ -18,7 +18,7 @@ From within a Garden page, you can change the value of default currency with the
 From within the Landing page, you can change the value of default currency with the following steps:
 
 1. Click on the **Settings** tab
-2. Click on the  ![mode edit outlined material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button
+2. Click on the  ![mode edit outlined material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button in the **Default currency** text field
 3. Select a currency from the dropdown menu
 4. Click on the **Save changes** button
 
