@@ -1,4 +1,7 @@
-To create an Ask, navigate to the Garden page and perform the following:
-> 1. Click on the + button at the bottom of the Garden page.
-> 2. Click on the “Asks” button.
-> 3. Click on the + button in the dialog footer buffer at the bottom.
+An Ask is the means by which you can ask for help in Plural. Each Ask belongs to a single Garden, and a single user.
+
+You can create an Ask in the Garden page with the following steps:
+
+1. Click on the ![add icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/add_24dp_E3E3E3.svg)  button in the bottom bar to open the **Create Ask** dialog
+2. Fill in the required fields
+4. Click on the **Save changes** button
