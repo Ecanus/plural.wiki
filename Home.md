@@ -4,4 +4,4 @@ Plural is a **free, open-source mutual aid application** designed to foster coll
 
 To learn more, please see the following:
 
-[Getting started](https://github.com/Ecanus/plural/wiki/Getting-Started) - [Report a bug](https://github.com/Ecanus/plural/issues/new/choose) - [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
+[Report a bug](https://github.com/Ecanus/plural/issues/new/choose) - [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
