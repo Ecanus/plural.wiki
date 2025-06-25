@@ -7,3 +7,5 @@ You can edit an Ask in the Garden page with the following steps:
 3. In the **My Asks** dialog click on the Ask you wish to edit
 4. In the **Edit Ask** dialog that appears, you can make any necessary changes to the Ask
 5. When finished, click on the **Save changes** button to save your changes
+
+![Gif walking through the steps to edit an Ask in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_edit_an_ask/001.gif)
