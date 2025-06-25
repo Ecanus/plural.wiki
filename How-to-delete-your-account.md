@@ -1,6 +1,6 @@
 You can delete your account at any time in the Landing page settings tab.
 
-Note, if you will have to delete all Gardens you have created before you can delete your account.
+_NOTE:_ you must delete all Gardens you have created before you can delete your account.
 
 You can delete your account from the Landing page with the following steps:
 
