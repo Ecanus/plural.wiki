@@ -10,6 +10,8 @@ In the Garden page, you can change either your first name, or your last name, wi
 3. Enter the value you want for **First name** or **Last name** into the corresponding text field
 4. Click the **Save changes** button
 
+![Gif walking through the steps to change your first and last name](https://storage.googleapis.com/plural-assets/wiki/how_to_change_your_name/001.gif)
+
 ## Changing first or last name in Landing page
 
 In the Landing page, you can change either your first name, or your last name, with the following steps:
@@ -18,3 +20,5 @@ In the Landing page, you can change either your first name, or your last name, w
 1. Click the **Settings** tab
 2. Enter the value you want for **First name** or **Last name** into the corresponding text field
 3. Click the **Save changes** button
+
+![Gif walking through the steps to change your first and last name](https://storage.googleapis.com/plural-assets/wiki/how_to_change_your_name/002.gif)
