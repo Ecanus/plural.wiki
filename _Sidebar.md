@@ -20,7 +20,7 @@
 * [Create an Ask](https://github.com/Ecanus/plural/wiki/How-to-create-an-Ask)
 * [Delete an Ask](https://github.com/Ecanus/plural/wiki/How-to-delete-an-Ask)
 * Delete your account
-* Edit an Ask
+* [Edit an Ask](https://github.com/Ecanus/plural/wiki/How-to-edit-an-Ask)
 * Leave a Garden
 * Mark an Ask as target met
 * [Sponsor / unsponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-or-unsponsor-an-Ask)
