@@ -16,7 +16,7 @@
 
 * [Change default currency](https://github.com/Ecanus/plural/wiki/How-to-change-default-currency)
 * [Change default instructions](https://github.com/Ecanus/plural/wiki/How-to-change-default-instructions)
-* Change your name
+* [Change your name](https://github.com/Ecanus/plural/wiki/How-to-change-your-name)
 * Create an Ask
 * Delete an Ask
 * Delete your account
