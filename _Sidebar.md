@@ -3,6 +3,8 @@
 * FAQ
 * Getting started
 * [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
+* How to report a bug
+* How to request a feature
 
 ## Features
 * Asks
