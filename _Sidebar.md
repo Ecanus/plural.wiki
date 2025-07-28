@@ -12,7 +12,6 @@
 * Gardens
 * Invitations
 * Landing page
-* Settings
 
 ## How to...
 
