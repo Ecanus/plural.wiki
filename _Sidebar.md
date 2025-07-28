@@ -4,7 +4,7 @@
 * Getting started
 * [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
 * [Report a bug](https://github.com/Ecanus/plural/issues/new?template=1-bug-report.yaml)
-* Request a feature
+* [Request a feature](https://github.com/Ecanus/plural/issues/new?template=2-feature-request.yaml)
 
 ## Features
 * Asks
