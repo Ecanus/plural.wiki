@@ -33,3 +33,5 @@
   * [Design](https://github.com/Ecanus/plural/wiki/Code-conventions#design)
   * [Documentation](https://github.com/Ecanus/plural/wiki/Code-conventions#documentation)
   * [Style](https://github.com/Ecanus/plural/wiki/Code-conventions#style)
+* Sentry
+  * [Manual setup](https://github.com/Ecanus/plural/wiki/Sentry-manual-setup)
