@@ -33,6 +33,3 @@
   * [Design](https://github.com/Ecanus/plural/wiki/Code-conventions#design)
   * [Documentation](https://github.com/Ecanus/plural/wiki/Code-conventions#documentation)
   * [Style](https://github.com/Ecanus/plural/wiki/Code-conventions#style)
-
-* BugSnag
-  * [Setup](https://github.com/Ecanus/plural/wiki/BugSnag-setup)
