@@ -19,12 +19,14 @@
 * [Change default instructions](https://github.com/Ecanus/plural/wiki/How-to-change-default-instructions)
 * [Change your name](https://github.com/Ecanus/plural/wiki/How-to-change-your-name)
 * [Create an Ask](https://github.com/Ecanus/plural/wiki/How-to-create-an-Ask)
+* [Create an account](https://github.com/Ecanus/plural/wiki/How-to-create-a-Plural-account)
 * [Delete an Ask](https://github.com/Ecanus/plural/wiki/How-to-delete-an-Ask)
 * [Delete your account](https://github.com/Ecanus/plural/wiki/How-to-delete-your-account)
 * [Edit an Ask](https://github.com/Ecanus/plural/wiki/How-to-edit-an-Ask)
 * Leave a Garden
 * Mark an Ask as target met
 * [Sponsor / unsponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-or-unsponsor-an-Ask)
+* [Use an open invitation code](https://github.com/Ecanus/plural/wiki/How-to-use-an-open-invitation-code)
 
 ## Dev
 
