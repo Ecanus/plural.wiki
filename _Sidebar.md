@@ -7,7 +7,7 @@
 * [Request a feature](https://github.com/Ecanus/plural/issues/new?template=2-feature-request.yaml)
 
 ## Features
-* Asks
+* [Asks](https://github.com/Ecanus/plural/wiki/Asks)
 * Do Documents
 * Gardens
 * Invitations
