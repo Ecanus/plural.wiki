@@ -1,4 +1,4 @@
-![Logo of the application written as "plural" with all in lowercase, with the "a" letter represented as a greater than symbol](https://storage.googleapis.com/plural-assets/Plural_App_Logo.png)
+![Logo of the application written as "plural" with all in lowercase, with the "a" letter represented as a greater than symbol](https://github.com/Ecanus/plural-media/blob/main/wiki/home/logo_full_tx-light_bg-dark_500x125.png)
 
 Plural is a **free, open-source, mutual aid application** designed to foster collective effort in communities. Users can request aid, and provide aid to others via posts, referred to as Asks, to outline their needs and how best to help them. 
 
