@@ -1,4 +1,4 @@
-In Plural, you can change the first name and last name of your account in your settings.
+You can change the first name and last name of your account in your settings.
 
 ## Changing first or last name in Garden page
 
