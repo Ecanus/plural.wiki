@@ -23,7 +23,7 @@
 * [Delete an Ask](https://github.com/Ecanus/plural/wiki/How-to-delete-an-Ask)
 * [Delete your account](https://github.com/Ecanus/plural/wiki/How-to-delete-your-account)
 * [Edit an Ask](https://github.com/Ecanus/plural/wiki/How-to-edit-an-Ask)
-* Leave a Garden
+* [Exit a Garden](https://github.com/Ecanus/plural/wiki/How-to-exit-a-Garden)
 * Mark an Ask as target met
 * [Sponsor / unsponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-or-unsponsor-an-Ask)
 * [Use an open invitation code](https://github.com/Ecanus/plural/wiki/How-to-use-an-open-invitation-code)
