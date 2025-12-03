@@ -1,6 +1,6 @@
 Sponsoring is a means of tracking which Asks you have given aid to. 
 
-You can toggle an Ask as sponsored - or unsponsored - from within an **View Ask** dialog.
+You can toggle an Ask as sponsored - or unsponsored - from within a **View Ask** dialog.
 
 ## Sponsoring an Ask in Garden page
 
