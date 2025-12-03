@@ -6,7 +6,7 @@ You can change the value for **default instructions** in your settings. The valu
 
 From within a Garden page, you can change the value of default instructions with the following steps:
 
-1. Hover your mouse at the bottom of the screen to reveal the ![settings icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/settings_24dp_E3E3E3.svg) button
+1. If it's hidden, hover your mouse at the bottom of the screen to reveal the ![settings icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/settings_24dp_E3E3E3.svg) button
 2. Click the ![settings icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/settings_24dp_E3E3E3.svg) button to open the **Settings**
 2. Update the value of **Default instructions**
 3. Click the ![save alt icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/save_alt_24dp_E3E3E3.svg) button in the dialog's buffer bar to save your changes
