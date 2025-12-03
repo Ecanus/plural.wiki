@@ -1,3 +1,5 @@
+## Deleting your account in Landing page
+
 You can delete your account from the Landing page with the following steps:
 
 1. Click on the ![settings icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/settings_24dp_E3E3E3.svg) tab
