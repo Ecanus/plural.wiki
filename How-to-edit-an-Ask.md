@@ -1,5 +1,7 @@
 An Ask is the means by which you can ask for help in Plural. Each Ask belongs to a single Garden, and a single user.
 
+## Editing an Ask in Garden page
+
 You can edit an Ask in the Garden page with the following steps:
 
 1. Click the ![add icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/add_24dp_E3E3E3.svg)  button at the bottom of the screen to open a **Create Ask** dialog
