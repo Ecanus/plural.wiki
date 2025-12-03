@@ -7,10 +7,10 @@ You can change the value for **default currency** in your settings. The value th
 From within a Garden page, you can change the value of default currency with the following steps:
 
 1. If it's hidden, hover your mouse at the bottom of the screen to reveal the ![settings icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/settings_24dp_E3E3E3.svg) button
-1. Click the ![settings icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/settings_24dp_E3E3E3.svg)  button to open the **Settings**
-2. Click the  ![mode edit outlined icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button in the **Default currency** text field
-3. Select a currency from the dropdown menu
-4. Click the ![save alt icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/save_alt_24dp_E3E3E3.svg) button in the dialog's buffer bar to save your changes
+2. Click the ![settings icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/settings_24dp_E3E3E3.svg)  button to open the **Settings** dialog
+3. Click the  ![mode edit outlined icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/mode_edit_outline_24dp_E3E3E3.svg)  button in the **Default currency** text field
+4. Select a currency from the dropdown menu
+5. Click the ![save alt icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/save_alt_24dp_E3E3E3.svg) button in the dialog's buffer bar to save your changes
 
 ![Gif walking through the steps to change default currency in Garden page](https://github.com/Ecanus/plural-media/blob/main/wiki/how_to_change_default_currency/001.gif)
 
