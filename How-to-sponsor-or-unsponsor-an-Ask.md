@@ -1,21 +1,24 @@
 Sponsoring is a means of tracking which Asks you have given aid to. 
 
-You can toggle an Ask as sponsored - or unsponsored - from within an Ask dialog box.
+You can toggle an Ask as sponsored - or unsponsored - from within an **View Ask** dialog.
 
-## Sponsoring an Ask 
+## Sponsoring an Ask in Garden page
 
 From within a Garden page, you can mark an Ask as sponsored through the following steps:
 
-1. Click on the ![more horiz rounded material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/more_horiz_24dp_E3E3E3.svg)  button beside an Ask in the Timeline
-2. Click on the toggle at the top of the Ask dialog to toggle it *on*
+1. Click on the ![more horiz rounded icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/more_horiz_24dp_E3E3E3.svg)  button beside an Ask in the Timeline
+2. Click on the toggle at the top of the Ask dialog to toggle it *on*. This will mark the corresponding Ask as sponsored. 
+    - You can also toggle it *off* again to mark as unsponsored, if you wish
 
 ![Gif walking through the steps to sponsor an Ask.](https://storage.googleapis.com/plural-assets/wiki/how_to_sponsor_unsponsor_an_ask/001.gif)
 
-## Unsponsoring an Ask 
+## Unsponsoring an Ask in Garden page
 
 From within a Garden page, you can mark an Ask as unsponsored through the following steps:
 
-1. Click on the ![more horiz rounded material icon](https://storage.googleapis.com/plural-assets/wiki/material_icons/more_horiz_24dp_E3E3E3.svg)  button beside an Ask in the Timeline
-2. Click on the toggle at the top of the Ask dialog to toggle it *off*
+1. Click the ![add icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/add_24dp_E3E3E3.svg)  button at the bottom of the screen to open the **Create Ask** dialog
+2. Click the ![volunteer activism icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/volunteer_activism_24dp_E3E3E3.svg)  button in the dialog's buffer bar to go to the **Sponsored Asks** dialog
+3. In the **Sponsored Asks** dialog click on the Ask you wish to view
+4. In the corresponding **View Ask** dialog that appears, you can click the toggle at the top to sponsor, or unsponsor, the Ask
 
 ![Gif walking through the steps to unsponsor an Ask.](https://storage.googleapis.com/plural-assets/wiki/how_to_sponsor_unsponsor_an_ask/002.gif)
