@@ -3,6 +3,10 @@ An Ask is how you seek help in Plural.
 
 Asks are posts you create that contain all the relevant information needed for other users to provide aid to you. All Asks belong to a single Garden and a single user.
 
+### See also:
+
+- [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
+
 ## Fields
 
 Asks have the following fields:
