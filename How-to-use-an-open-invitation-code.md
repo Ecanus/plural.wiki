@@ -1,4 +1,6 @@
-Invitations are how you join a Garden. An open invitation is an invitation that can be redeemed by anyone who has the correct code.
+Invitations are how you join a Garden. 
+
+An open invitation is an invitation that can be redeemed by anyone who has the correct code.
 
 ### See also:
 
