@@ -1,3 +1,7 @@
+### See also:
+
+- [Landing page](https://github.com/Ecanus/plural/wiki/Landing-Page)
+
 ## Deleting your account in Landing page
 
 You can delete your account from the Landing page with the following steps:
@@ -8,7 +12,7 @@ You can delete your account from the Landing page with the following steps:
 
 Please note:
 
-* Deleting your account will also **delete all Asks you've made**
+* Deleting your account will **delete all Asks you've made**
 * You must delete all Gardens you have created before you can delete your account
 
 ![Gif walking through the steps to delete your account](https://storage.googleapis.com/plural-assets/wiki/how_to_delete_your_account/001.gif)
