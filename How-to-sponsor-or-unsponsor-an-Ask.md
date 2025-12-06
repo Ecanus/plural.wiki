@@ -2,6 +2,10 @@ Sponsoring is a means of tracking which Asks you have given aid to.
 
 You can toggle an Ask as sponsored - or unsponsored - from within a **View Ask** dialog.
 
+### See also:
+
+- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
+
 ## Sponsoring an Ask in Garden page
 
 From within a Garden page, you can mark an Ask as sponsored through the following steps:
