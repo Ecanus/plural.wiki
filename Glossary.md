@@ -4,10 +4,10 @@ An Ask is the name given to a request for help made in the Plural app.
 See [more](https://github.com/Ecanus/plural/wiki/Asks).
 
 ## Boon
-An attribute of an Ask. The minimum amount of funds that would best help towards the target sum of an Ask.
+An attribute of a Monetary Ask. The minimum amount of funds that would best help towards the Target sum of an Ask.
 
 ## Currency
-An attribute of an Ask. The currency of the Target Sum of the Ask.
+An attribute of a Monetary Ask. The currency of the Target sum of the Ask.
 
 ## Deadline Date
 An attribute of an Ask. The time by which funds for the Ask would be most helpful.
@@ -39,4 +39,4 @@ See [more](https://github.com/Ecanus/plural/wiki/Invitations).
 The act of providing aid to an Ask. For a monetary Ask this means sending funds to the user.
 
 ## Target Sum
-An attribute of an Ask. The total amount of funds to raise for the Ask.
+An attribute of a Monetary Ask. The total amount of funds to raise for the Ask.
