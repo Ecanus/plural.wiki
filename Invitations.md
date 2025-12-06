@@ -1,4 +1,4 @@
-## What is an Invitation?
+## Introduction
 
 Invitations are the method by which users can be added to a Garden. Once the expiry date of an invitation passes, it is no longer valid and cannot be used to gain access to a Garden.
 
