@@ -2,6 +2,13 @@
 
 A Garden is an invite-only space for users to ask for, and receive, help. You can join existing Gardens via private or open invitations.
 
+### See also:
+
+- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
+- [Invitations](https://github.com/Ecanus/plural/wiki/Invitations)
+
+## Parts of a Garden
+
 ### The Clock
 
 The Garden Clock is is located at the top of a Garden, and displays the name of the Garden, and the current date. The Garden Timeline refresh button is also located here.
