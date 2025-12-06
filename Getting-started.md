@@ -1,5 +1,7 @@
 Welcome to the official Plural wiki, where you can learn about key features, and the basics of the app.
 
+### Plural First Steps
+
 - [Make an account](https://github.com/Ecanus/plural/wiki/How-to-create-a-Plural-account)
 
 - [Join a Garden](https://github.com/Ecanus/plural/wiki/How-to-use-an-open-invitation-code)
