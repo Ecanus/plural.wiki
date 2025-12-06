@@ -1,9 +1,10 @@
-To join a new Garden, you must first be invited. An open invitation code can be redeemed by anyone.
+Invitations are how you join a Garden. An open invitation is an invitation that can be redeemed by anyone who has the correct code.
 
 ### See also:
 
-- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
 - [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
+- [Invitations](https://github.com/Ecanus/plural/wiki/Invitations)
+
 ## Redeeming an open invitation code in Landing page
 
 You can redeem an open invitation code in the Landing page through the following steps:
