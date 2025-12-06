@@ -19,7 +19,7 @@ Asks have the following fields:
 
 Additionally, Asks have other fields based on their types.
 
-### Monetary Asks
+### Monetary Ask
 
 Monetary Asks are requests which receive sponsorship as funds. The additional fields of a Monetary Ask are:
 
