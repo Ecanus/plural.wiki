@@ -4,7 +4,7 @@ Welcome to the official Plural wiki, where you can learn about key features, and
 
 - [Join a Garden](https://github.com/Ecanus/plural/wiki/How-to-use-an-open-invitation-code)
 
-- Set up your [default currency](https://github.com/Ecanus/plural/wiki/How-to-change-default-currency) and [default instructions](https://github.com/Ecanus/plural/wiki/How-to-change-default-instructions)
+- [Set up default currency](https://github.com/Ecanus/plural/wiki/How-to-change-default-currency) and [default instructions](https://github.com/Ecanus/plural/wiki/How-to-change-default-instructions)
 
 - [Create an Ask](https://github.com/Ecanus/plural/wiki/How-to-create-an-Ask)
 
