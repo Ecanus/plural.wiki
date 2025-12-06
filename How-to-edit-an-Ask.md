@@ -1,4 +1,11 @@
-An [Ask](https://github.com/Ecanus/plural/wiki/Glossary#ask) is the means by which you can ask for help in Plural. Each Ask belongs to a single Garden, and a single user.
+An Ask is how you seek help in Plural.
+
+Each Ask belongs to a single Garden, and a single user.
+
+### See also:
+
+- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
+- [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
 
 ## Editing an Ask in Garden page
 
