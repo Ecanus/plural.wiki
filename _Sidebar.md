@@ -1,6 +1,6 @@
 ## [Home](https://github.com/Ecanus/plural/wiki)
 
-* FAQ
+* [FAQ](https://github.com/Ecanus/plural/wiki/FAQ)
 * [Getting started](https://github.com/Ecanus/plural/wiki/Getting-started)
 * [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
 * [Report a bug](https://github.com/Ecanus/plural/issues/new?template=1-bug-report.yaml)
