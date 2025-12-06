@@ -1,11 +1,11 @@
 ## What is the Landing page?
 
-The Landing page is a space where users can perform the following actions:
+The Landing page is a space where you can perform the following actions:
 
-- Navigate to Gardens they belong to
+- Navigate to Gardens you belong to
 - Redeem open invitation codes
 - Accept, or decline, private invitations
-- Change their user settings
+- Change your user settings
 
 ### See also:
 
