@@ -1,11 +1,16 @@
 ## What is the Landing page?
 
-The Landing page is a space where users can, amongst other actions:
+The Landing page is a space where users can perform the following actions:
 
 - Navigate to Gardens they belong to
 - Redeem open invitation codes
 - Accept, or decline, private invitations
 - Change their user settings
+
+### See also:
+
+- [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
+- [Invitations](https://github.com/Ecanus/plural/wiki/Invitations)
 
 ## Tabs
 
