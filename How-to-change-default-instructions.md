@@ -1,6 +1,10 @@
-The [instructions](https://github.com/Ecanus/plural/wiki/Glossary#instructions) of an Ask explain how other users can provide aid.
+The instructions of an Ask is where you put steps on how other users can provide you aid.
 
 You can change the value for **default instructions** in your settings. The value that you set will be used to pre-fill the **instructions** field of an Ask when creating a new one.
+
+### See also:
+
+- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
 
 ## Changing default instructions in Garden page
 
