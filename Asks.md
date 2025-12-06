@@ -1,5 +1,5 @@
 ## What is an Ask?
-An Ask is the means by which you can ask for help in Plural. Each and every ask belongs to a single Garden and a single user.
+An Ask is how you make a request for help in Plural. Each and every Ask belongs to a single Garden and a single user.
 
 ## Fields
 
