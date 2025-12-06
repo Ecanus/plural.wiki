@@ -28,3 +28,5 @@ Monetary Asks are requests which receive sponsorship as funds. The additional fi
 - **Boon**. The smallest ideal donation amount for the Ask.
 
 - **Currency**. The corresponding currency for the Target sum and Boon of the Ask.
+
+![Picture of the view ask dialog of a monetary ask. Showing the target sum, boon, description, and instructions of the Ask](https://github.com/Ecanus/plural-media/blob/main/wiki/features_asks/features_asks_monetary_ask_view_ask_dialog.png)
