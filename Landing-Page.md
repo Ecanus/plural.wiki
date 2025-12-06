@@ -1,4 +1,4 @@
-## What is the Landing page?
+## Introduction
 
 The Landing page is a space where you can perform the following actions:
 
