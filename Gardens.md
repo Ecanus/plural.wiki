@@ -7,6 +7,8 @@ A Garden is an invite-only space for users to ask for, and receive, help. You ca
 - [Asks](https://github.com/Ecanus/plural/wiki/Asks)
 - [Invitations](https://github.com/Ecanus/plural/wiki/Invitations)
 
+![Picture of a Garden Page, showcasing the Garden Clock, Garden Timeline, and Garden Footer](https://github.com/Ecanus/plural-media/blob/main/wiki/features_gardens/features_gardens_garden_page.png)
+
 ## Parts of a Garden
 
 ### The Clock
