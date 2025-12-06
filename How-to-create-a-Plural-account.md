@@ -1,4 +1,4 @@
-You can create a new account in Plural directly from the [home page](https://www.pluralapp.ca/) with the following steps:
+You can create a new account directly in the Plural home page with the following steps:
 
 ## Creating an account in Plural
 
