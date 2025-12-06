@@ -11,7 +11,7 @@
 * [Do Documents](https://github.com/Ecanus/plural/wiki/Do-Documents)
 * [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
 * [Invitations](https://github.com/Ecanus/plural/wiki/Invitations)
-* Landing page
+* [Landing page](https://github.com/Ecanus/plural/wiki/Landing-Page)
 
 ## How to...
 
