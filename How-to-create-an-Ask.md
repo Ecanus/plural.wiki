@@ -1,4 +1,11 @@
-An [Ask](https://github.com/Ecanus/plural/wiki/Glossary#ask) is the means by which you can ask for help in Plural. Each Ask belongs to a single Garden, and a single user.
+An Ask is how you seek help in Plural.
+
+Each Ask belongs to a single Garden, and a single user.
+
+### See also:
+
+- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
+- [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
 
 ## Creating an Ask in Garden page
 
@@ -10,7 +17,7 @@ You can create an Ask in the Garden page through the following steps:
 4. When finished, click the ![save alt icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/save_alt_24dp_E3E3E3.svg) button to create the Ask
 
 Please note:
-1. The [Boon](https://github.com/Ecanus/plural/wiki/Glossary#boon) must be less than the [Target sum](https://github.com/Ecanus/plural/wiki/Glossary#target-sum)
-2. Both the [Description](https://github.com/Ecanus/plural/wiki/Glossary#description) and the [Instructions](https://github.com/Ecanus/plural/wiki/Glossary#instructions) fields support markdown for urls
+1. The value of the Boon must be less than the Target sum
+2. Both the Description and the Instructions fields support markdown for urls
 
 ![Gif walking through the steps to create an Ask in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_create_an_ask/001.gif)
