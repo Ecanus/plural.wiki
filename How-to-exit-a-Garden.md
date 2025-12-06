@@ -1,4 +1,11 @@
-A Garden is a collection of users in Plural. To exit a Garden is to permanently leave the Garden and delete all your Asks belonging to that Garden.
+A Garden is an invite-only space for users to ask for, and receive, help. 
+
+To exit a Garden is to permanently leave the Garden and delete all your Asks belonging to that Garden.
+
+### See also:
+
+- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
+- [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
 
 ## Exiting a Garden in a Garden page
 
