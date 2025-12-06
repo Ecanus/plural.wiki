@@ -8,4 +8,4 @@ Welcome to the official Plural wiki, where you can learn about key features, and
 
 - [Create an Ask](https://github.com/Ecanus/plural/wiki/How-to-create-an-Ask)
 
-- [Sponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-or-unspo
+- [Sponsor an Ask](https://github.com/Ecanus/plural/wiki/How-to-sponsor-or-unsponsor-an-Ask)
