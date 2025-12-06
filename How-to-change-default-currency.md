@@ -1,6 +1,10 @@
-The [currency](https://github.com/Ecanus/plural/wiki/Glossary#currency) of an Ask denotes the expected currency of the Ask's [target sum](github.com/Ecanus/plural/wiki/Glossary#target-sum) and [boon](https://github.com/Ecanus/plural/wiki/Glossary#boon).
+The currency of an Ask denotes the expected currency of the Ask's target sum and boon.
 
-You can change the value for **default currency** in your settings. The value that you set will be used to pre-fill the **currency** field of an Ask when creating a new Ask.
+You can change the value for **default currency** in your settings. The value that you set will be used to pre-fill the **currency** field of an Ask whenever you create a new Ask.
+
+### See also:
+
+- [Asks](https://github.com/Ecanus/plural/wiki/Asks)
 
 ## Changing default currency in Garden page
 
