@@ -9,7 +9,7 @@
 ## Features
 * [Asks](https://github.com/Ecanus/plural/wiki/Asks)
 * [Do Documents](https://github.com/Ecanus/plural/wiki/Do-Documents)
-* Gardens
+* [Gardens](https://github.com/Ecanus/plural/wiki/Gardens)
 * Invitations
 * Landing page
 
