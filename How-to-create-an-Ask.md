@@ -20,4 +20,4 @@ Please note:
 1. The value of the Boon must be less than the Target sum
 2. Both the Description and the Instructions fields support markdown for urls
 
-![Gif walking through the steps to create an Ask in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_create_an_ask/001.gif)
+![Gif walking through the steps to create an Ask in a Garden page](https://github.com/Ecanus/plural-media/blob/main/wiki/how_to_create_an_ask/v0.0.4_how_to_create_an_ask_garden_page.gif)
