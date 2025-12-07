@@ -15,4 +15,4 @@ Please note:
 * Deleting your account will **delete all Asks you've made**
 * You must delete all Gardens you have created before you can delete your account
 
-![Gif walking through the steps to delete your account](https://storage.googleapis.com/plural-assets/wiki/how_to_delete_your_account/001.gif)
+![Gif walking through the steps required to delete your account](https://github.com/Ecanus/plural-media/blob/main/wiki/how_to_delete_your_account/v0.0.4_how_to_delete_your_account_landing_page.gif)
