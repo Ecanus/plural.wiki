@@ -17,4 +17,4 @@ You can delete an Ask in the Garden page through the following steps:
 4. In the corresponding **Edit Ask** dialog that appears, scroll down to the bottom and click **Delete Ask**
 5. Click on **Delete Ask** in the confirmation dialog to delete this Ask
 
-![Gif walking through the steps to delete an Ask in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_delete_an_ask/001.gif)
+![Gif walking through the steps to delete an Ask in a Garden page](https://github.com/Ecanus/plural-media/blob/main/wiki/how_to_delete_an_ask/v0.0.4_how_to_delete_an_ask_garden_page.gif)
