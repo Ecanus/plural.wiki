@@ -17,4 +17,4 @@ You can edit an Ask in the Garden page through the following steps:
 4. In the corresponding **Edit Ask** dialog that appears, you can make any necessary changes to the Ask
 5. When finished, click the ![save alt icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/save_alt_24dp_E3E3E3.svg) button in the dialog's buffer bar to save your changes
 
-![Gif walking through the steps to edit an Ask in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_edit_an_ask/001.gif)
+![Gif walking through the steps required to edit an Ask in a Garden page](https://github.com/Ecanus/plural-media/blob/main/wiki/how_to_edit_an_ask/v0.0.4_how_to_edit_an_ask_garden_page.gif)
