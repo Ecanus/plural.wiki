@@ -15,7 +15,7 @@ From within a Garden page, you can change the value of default instructions with
 3. Update the value of **Default instructions**
 4. Click the ![save alt icon](https://github.com/Ecanus/plural-media/blob/main/material_icons/save_alt_24dp_E3E3E3.svg) button in the dialog's buffer bar to save your changes
 
-![Gif walking through the steps to change default instructions in Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_change_default_instructions/001.gif)
+![Gif walking through the steps to change default instructions in Garden page](https://github.com/Ecanus/plural-media/blob/main/wiki/how_to_change_default_instructions/v0.0.4_how_to_change_default_instructions_garden_page.gif)
 
 ## Changing default instructions in Landing page
 
@@ -25,4 +25,4 @@ From within the Landing page, you can change the value of default instructions w
 2. Update the value of **Default instructions**
 3. Click on the **Save changes** button to save your changes
 
-![Gif walking through the steps to change default instructions in Landing page](https://storage.googleapis.com/plural-assets/wiki/how_to_change_default_instructions/002.gif)
+![Gif walking through the steps to change default instructions in Landing page](https://github.com/Ecanus/plural-media/blob/main/wiki/how_to_change_default_instructions/v0.0.4_how_to_change_default_instructions_landing_page.gif)
