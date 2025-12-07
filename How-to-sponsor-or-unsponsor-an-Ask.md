@@ -14,7 +14,7 @@ From within a Garden page, you can mark an Ask as sponsored through the followin
 2. Click on the toggle at the top of the Ask dialog to toggle it *on*. This will mark the corresponding Ask as sponsored. 
     - You can also toggle it *off* again to mark as unsponsored, if you wish
 
-![Gif walking through the steps to sponsor an Ask.](https://storage.googleapis.com/plural-assets/wiki/how_to_sponsor_unsponsor_an_ask/001.gif)
+![Gif walking through the steps required  to sponsor an Ask in a Garden page](https://storage.googleapis.com/plural-assets/wiki/how_to_sponsor_unsponsor_an_ask/001.gif)
 
 ## Unsponsoring an Ask in Garden page
 
