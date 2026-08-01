@@ -5,6 +5,7 @@
 * [Glossary](https://github.com/Ecanus/plural/wiki/Glossary)
 * [Report a bug](https://github.com/Ecanus/plural/issues/new?template=1-bug-report.yaml)
 * [Request a feature](https://github.com/Ecanus/plural/issues/new?template=2-feature-request.yaml)
+* [Troubleshooting](https://github.com/Ecanus/plural/wiki/Troubleshooting)
 
 ## Features
 * [Asks](https://github.com/Ecanus/plural/wiki/Asks)
